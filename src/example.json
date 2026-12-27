@@ -1,0 +1,84 @@
+{
+ "requirements": [
+  "Experience building web interfaces with React",
+  "Good knowledge of SQL",
+  "You write automated tests for your code",
+  "Experience with Docker or Kubernetes",
+  "Comfortable presenting your work to a group",
+  "Experience with accessibility standards",
+  "Currently enrolled in a computer science degree",
+  "Fluent English",
+  "Conversational Dutch"
+ ],
+ "lines": [
+  "Computer science student in Bologna, second year of the BSc",
+  "Ferry times: a Next.js site that shows delays on six ferry lines, 900 visitors a week",
+  "Reads the timetable from PostgreSQL and refreshes it every five minutes",
+  "45 Playwright tests run on every pull request",
+  "Museum guide at MAMbo, weekends since 2025",
+  "Explains the ship engine collection to school groups and tourists",
+  "Rewrote the audio guide script after asking 30 visitors what confused them",
+  "TypeScript, Python, Git, Figma",
+  "Hoping to learn Docker this winter",
+  "Italian (native), English (C1), Dutch (A1)"
+ ],
+ "matches": [
+  {
+   "verdict": "proof",
+   "score": 0.5496957184630334,
+   "lines": [
+    1
+   ]
+  },
+  {
+   "verdict": "proof",
+   "score": 0.696405167138525,
+   "lines": [
+    2
+   ]
+  },
+  {
+   "verdict": "proof",
+   "score": 0.6546932984939421,
+   "lines": [
+    3
+   ]
+  },
+  {
+   "verdict": "none",
+   "score": 0.1,
+   "lines": []
+  },
+  {
+   "verdict": "unsure",
+   "score": 0.4085144298135243,
+   "lines": [
+    5
+   ]
+  },
+  {
+   "verdict": "none",
+   "score": 0.17518362047519775,
+   "lines": []
+  },
+  {
+   "verdict": "proof",
+   "score": 0.6438151773430059,
+   "lines": [
+    0
+   ]
+  },
+  {
+   "verdict": "proof",
+   "score": 0.95,
+   "lines": [
+    9
+   ]
+  },
+  {
+   "verdict": "none",
+   "score": 0.15,
+   "lines": []
+  }
+ ]
+}

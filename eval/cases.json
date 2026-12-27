@@ -1,0 +1,1056 @@
+[
+ {
+  "id": "frontend-student",
+  "split": "dev",
+  "cv": [
+   "Third-year Computer Science student looking for a summer internship",
+   "Built a recipe-sharing web app with Next.js and TypeScript, used by 300 students",
+   "Wrote end-to-end tests in Playwright for the sign-up and search pages",
+   "Deployed the app on Vercel and set up a GitHub Actions pipeline that runs tests on every push",
+   "Designed the interface in Figma and tested it with eight classmates",
+   "Part-time barista at Corner Coffee, 2024 to 2025",
+   "Trained four new employees and handled closing on weekends",
+   "Languages: Portuguese (native), English (C1)",
+   "Skills: HTML, CSS, JavaScript, Git"
+  ],
+  "requirements": [
+   {
+    "text": "Experience building user interfaces with React",
+    "proof": [
+     1
+    ]
+   },
+   {
+    "text": "Knowledge of Java and Spring Boot",
+    "proof": []
+   },
+   {
+    "text": "Familiarity with automated testing",
+    "proof": [
+     2,
+     3
+    ]
+   },
+   {
+    "text": "Fluent English",
+    "proof": [
+     7
+    ]
+   },
+   {
+    "text": "Experience with CI/CD",
+    "proof": [
+     3
+    ]
+   },
+   {
+    "text": "Experience with native mobile development on iOS or Android",
+    "proof": []
+   },
+   {
+    "text": "You use version control every day",
+    "proof": [
+     8,
+     3
+    ]
+   },
+   {
+    "text": "Able to turn design mockups into working pages",
+    "proof": [
+     4
+    ]
+   },
+   {
+    "text": "Currently enrolled in a degree in computer science or a related field",
+    "proof": [
+     0
+    ]
+   },
+   {
+    "text": "Experience with GraphQL APIs",
+    "proof": []
+   }
+  ]
+ },
+ {
+  "id": "backend-junior",
+  "split": "dev",
+  "cv": [
+   "BSc Software Engineering, University of Tartu, graduating 2027",
+   "Backend intern at a logistics company, June to September 2026",
+   "Added REST endpoints in Go that return parcel locations to the mobile team",
+   "Moved nightly reports from cron scripts to Kubernetes jobs",
+   "Cut the slowest PostgreSQL query from 4 seconds to 90 milliseconds by adding a partial index",
+   "Took part in the weekly on-call rotation and wrote two incident reports",
+   "Personal project: chat server in Rust that handles 2,000 open connections",
+   "Interested in learning Terraform and AWS",
+   "Estonian (native), English (B2), German (A2)"
+  ],
+  "requirements": [
+   {
+    "text": "Experience designing or building APIs",
+    "proof": [
+     2
+    ]
+   },
+   {
+    "text": "Good knowledge of relational databases and SQL performance",
+    "proof": [
+     4
+    ]
+   },
+   {
+    "text": "Experience with container orchestration",
+    "proof": [
+     3
+    ]
+   },
+   {
+    "text": "Hands-on experience with AWS",
+    "proof": []
+   },
+   {
+    "text": "Professional working proficiency in German",
+    "proof": []
+   },
+   {
+    "text": "Previous internship in software development",
+    "proof": [
+     1,
+     2
+    ]
+   },
+   {
+    "text": "Experience responding to production incidents",
+    "proof": [
+     5
+    ]
+   },
+   {
+    "text": "Experience with a systems programming language such as C++ or Rust",
+    "proof": [
+     6
+    ]
+   },
+   {
+    "text": "Experience with machine learning models",
+    "proof": []
+   },
+   {
+    "text": "Experience with React",
+    "proof": []
+   }
+  ]
+ },
+ {
+  "id": "data-analyst",
+  "split": "dev",
+  "cv": [
+   "MSc Statistics student, second year",
+   "Analysed 1.2 million bus ticket records in Python with pandas to find overcrowded routes",
+   "Presented the findings to the city transport office, which changed two timetables",
+   "Built a Power BI dashboard that the sales team opens every Monday",
+   "Trained a gradient boosting model that predicts customer churn, AUC 0.81",
+   "Teaching assistant for Introduction to Probability, 40 students",
+   "Wrote SQL queries to join order and customer tables for monthly reports",
+   "Volunteer photographer for the university film club",
+   "French (native), English (C1), Spanish (B1)"
+  ],
+  "requirements": [
+   {
+    "text": "Strong Python skills for data analysis",
+    "proof": [
+     1
+    ]
+   },
+   {
+    "text": "Experience creating dashboards and visualisations",
+    "proof": [
+     3
+    ]
+   },
+   {
+    "text": "Able to explain results to non-technical people",
+    "proof": [
+     2
+    ]
+   },
+   {
+    "text": "Experience with SQL",
+    "proof": [
+     6
+    ]
+   },
+   {
+    "text": "Practical experience with machine learning",
+    "proof": [
+     4
+    ]
+   },
+   {
+    "text": "Experience with deep learning frameworks such as PyTorch",
+    "proof": []
+   },
+   {
+    "text": "Experience with Tableau",
+    "proof": []
+   },
+   {
+    "text": "Experience with cloud data warehouses such as Snowflake or BigQuery",
+    "proof": []
+   },
+   {
+    "text": "Solid background in statistics",
+    "proof": [
+     0,
+     5
+    ]
+   },
+   {
+    "text": "Experience with big data tools such as Spark",
+    "proof": []
+   }
+  ]
+ },
+ {
+  "id": "sysadmin",
+  "split": "dev",
+  "cv": [
+   "IT support technician, City Hospital, 2023 to 2026",
+   "Answered around 30 helpdesk tickets a day for 900 staff members",
+   "Managed user accounts and group policies in Active Directory",
+   "Replaced 120 workstations and moved them from Windows 10 to Windows 11 over one summer",
+   "Wrote PowerShell scripts that create new accounts from an HR spreadsheet",
+   "Set up a home lab with Proxmox, pfSense and three Debian servers",
+   "Completed the Cisco CCNA course at evening school",
+   "Holds a category B driving licence",
+   "Polish (native), English (B2)"
+  ],
+  "requirements": [
+   {
+    "text": "Experience administering Windows environments",
+    "proof": [
+     2,
+     3
+    ]
+   },
+   {
+    "text": "Scripting skills to automate routine tasks",
+    "proof": [
+     4
+    ]
+   },
+   {
+    "text": "Basic networking knowledge",
+    "proof": [
+     6,
+     5
+    ]
+   },
+   {
+    "text": "Experience with Linux servers",
+    "proof": [
+     5
+    ]
+   },
+   {
+    "text": "Customer-facing support experience",
+    "proof": [
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Experience with Microsoft Azure",
+    "proof": []
+   },
+   {
+    "text": "Experience with SIEM tools such as Splunk",
+    "proof": []
+   },
+   {
+    "text": "Driving licence",
+    "proof": [
+     7
+    ]
+   },
+   {
+    "text": "Experience with virtualisation",
+    "proof": [
+     5
+    ]
+   },
+   {
+    "text": "Experience managing a team",
+    "proof": []
+   }
+  ]
+ },
+ {
+  "id": "marketing",
+  "split": "dev",
+  "cv": [
+   "Marketing assistant at an outdoor clothing shop, two years",
+   "Grew the Instagram account from 2,000 to 15,000 followers with weekly short videos",
+   "Wrote the monthly newsletter sent to 8,000 subscribers in Mailchimp",
+   "Ran Google Ads campaigns with a budget of 1,500 euros a month",
+   "Organised a stand at two trade fairs in Munich",
+   "Edited product photos in Lightroom and Photoshop",
+   "BA in Media Studies, University of Leipzig",
+   "German (native), English (C1), Italian (A2)"
+  ],
+  "requirements": [
+   {
+    "text": "Experience managing social media channels",
+    "proof": [
+     1
+    ]
+   },
+   {
+    "text": "Experience with email marketing",
+    "proof": [
+     2
+    ]
+   },
+   {
+    "text": "Experience with paid advertising",
+    "proof": [
+     3
+    ]
+   },
+   {
+    "text": "Knowledge of search engine optimisation",
+    "proof": []
+   },
+   {
+    "text": "Experience planning events",
+    "proof": [
+     4
+    ]
+   },
+   {
+    "text": "Fluent German and English",
+    "proof": [
+     7
+    ]
+   },
+   {
+    "text": "Fluent Italian",
+    "proof": []
+   },
+   {
+    "text": "Basic knowledge of HTML and CSS",
+    "proof": []
+   },
+   {
+    "text": "Degree in marketing, communication or media",
+    "proof": [
+     6
+    ]
+   }
+  ]
+ },
+ {
+  "id": "security-student",
+  "split": "test",
+  "cv": [
+   "BSc Cybersecurity, third year, average 8.4 out of 10",
+   "Placed 12th of 140 teams in a national capture the flag competition",
+   "Set up Wazuh on two virtual machines and wrote rules that detect repeated failed logins",
+   "Found and reported a stored XSS bug in the student portal",
+   "Wrote a port scanner in Python as a course project",
+   "Member of the university hacking club, runs the beginner evening",
+   "Summer job at a garden centre, 2025",
+   "Reads about reverse engineering and wants to learn Ghidra",
+   "Dutch (native), English (C1)"
+  ],
+  "requirements": [
+   {
+    "text": "Experience with SIEM or log monitoring",
+    "proof": [
+     2
+    ]
+   },
+   {
+    "text": "Knowledge of web application vulnerabilities",
+    "proof": [
+     3
+    ]
+   },
+   {
+    "text": "Programming skills in Python or a similar language",
+    "proof": [
+     4
+    ]
+   },
+   {
+    "text": "Experience with reverse engineering tools",
+    "proof": []
+   },
+   {
+    "text": "Experience with cloud security",
+    "proof": []
+   },
+   {
+    "text": "Interest in security shown outside of your studies",
+    "proof": [
+     1,
+     5
+    ]
+   },
+   {
+    "text": "Experience with ISO 27001 audits",
+    "proof": []
+   },
+   {
+    "text": "Good command of English",
+    "proof": [
+     8
+    ]
+   },
+   {
+    "text": "Comfortable speaking in front of a group",
+    "proof": [
+     5
+    ]
+   },
+   {
+    "text": "Experience with Kubernetes",
+    "proof": []
+   }
+  ]
+ },
+ {
+  "id": "mobile-dev",
+  "split": "test",
+  "cv": [
+   "Junior Android developer at a parking app start-up, one year",
+   "Rebuilt the payment screen in Kotlin and Jetpack Compose",
+   "Reduced crashes by 40 percent by fixing memory leaks found with LeakCanary",
+   "Published two of my own apps on Google Play, 6,000 downloads together",
+   "Reviewed pull requests from two other developers every week",
+   "Worked in two-week sprints with a designer and a product owner",
+   "BSc Computer Engineering, Politecnico di Torino, 2025",
+   "Italian (native), English (B2)"
+  ],
+  "requirements": [
+   {
+    "text": "Experience with native Android development",
+    "proof": [
+     0,
+     1
+    ]
+   },
+   {
+    "text": "Experience with Swift or iOS development",
+    "proof": []
+   },
+   {
+    "text": "Experience with React Native",
+    "proof": []
+   },
+   {
+    "text": "Experience taking part in code reviews",
+    "proof": [
+     4
+    ]
+   },
+   {
+    "text": "Experience working in an agile team",
+    "proof": [
+     5
+    ]
+   },
+   {
+    "text": "You have shipped an app to real users",
+    "proof": [
+     3
+    ]
+   },
+   {
+    "text": "Degree in computer science, engineering or similar",
+    "proof": [
+     6
+    ]
+   },
+   {
+    "text": "Experience finding and fixing performance problems",
+    "proof": [
+     2
+    ]
+   },
+   {
+    "text": "Experience with backend development in Java",
+    "proof": []
+   },
+   {
+    "text": "Experience with user research",
+    "proof": []
+   }
+  ]
+ },
+ {
+  "id": "ml-student",
+  "split": "test",
+  "cv": [
+   "MSc Artificial Intelligence student, University of Ljubljana",
+   "Fine-tuned a BERT model to sort customer emails into nine topics, macro F1 0.87",
+   "Built a question answering tool over 400 PDF manuals using embeddings and a vector database",
+   "Wrote a test set of 150 questions to measure how often the tool gives a wrong answer",
+   "Wrapped the model in a FastAPI service and packaged it with Docker",
+   "Co-author of a workshop paper on detecting sarcasm in Slovenian",
+   "Played violin in the youth orchestra for eight years",
+   "Slovenian (native), English (C2), Croatian (C1)"
+  ],
+  "requirements": [
+   {
+    "text": "Experience with natural language processing",
+    "proof": [
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "text": "Experience with retrieval-augmented generation",
+    "proof": [
+     2
+    ]
+   },
+   {
+    "text": "Experience evaluating the quality of AI systems",
+    "proof": [
+     3,
+     1
+    ]
+   },
+   {
+    "text": "Experience deploying models as an API",
+    "proof": [
+     4
+    ]
+   },
+   {
+    "text": "Experience with computer vision",
+    "proof": []
+   },
+   {
+    "text": "Experience with containers",
+    "proof": [
+     4
+    ]
+   },
+   {
+    "text": "Research experience or publications",
+    "proof": [
+     5
+    ]
+   },
+   {
+    "text": "Experience with TypeScript and React",
+    "proof": []
+   },
+   {
+    "text": "Experience with reinforcement learning",
+    "proof": []
+   },
+   {
+    "text": "Excellent written and spoken English",
+    "proof": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "qa-tester",
+  "split": "test",
+  "cv": [
+   "Software tester at an insurance company, 2024 to 2026",
+   "Wrote test cases from user stories and tracked bugs in Jira",
+   "Automated 60 regression tests with Selenium and Java",
+   "Tested REST services with Postman before each release",
+   "ISTQB Foundation Level certificate, 2024",
+   "Explained recurring bugs to developers in the daily stand-up",
+   "Studied Accounting at Vilnius University",
+   "Lithuanian (native), English (B2), Russian (B2)"
+  ],
+  "requirements": [
+   {
+    "text": "Experience with test automation",
+    "proof": [
+     2
+    ]
+   },
+   {
+    "text": "Experience testing APIs",
+    "proof": [
+     3
+    ]
+   },
+   {
+    "text": "ISTQB certification",
+    "proof": [
+     4
+    ]
+   },
+   {
+    "text": "Experience with bug tracking tools",
+    "proof": [
+     1
+    ]
+   },
+   {
+    "text": "Experience with performance testing tools such as JMeter",
+    "proof": []
+   },
+   {
+    "text": "Experience with JavaScript",
+    "proof": []
+   },
+   {
+    "text": "Knowledge of finance or insurance",
+    "proof": [
+     0,
+     6
+    ]
+   },
+   {
+    "text": "Experience with mobile app testing",
+    "proof": []
+   },
+   {
+    "text": "Good communication with developers",
+    "proof": [
+     5
+    ]
+   },
+   {
+    "text": "Native-level French",
+    "proof": []
+   }
+  ]
+ },
+ {
+  "id": "lab-technician",
+  "split": "test",
+  "cv": [
+   "Laboratory technician at a dairy company, three years",
+   "Tested 80 milk samples a day for bacteria and fat content",
+   "Kept the records needed for the yearly food safety inspection",
+   "Repaired and calibrated the pH meters and centrifuges",
+   "Showed two apprentices how to prepare samples",
+   "Wrote an Excel sheet that marks results outside the limits",
+   "Vocational diploma in Food Chemistry",
+   "Danish (native), English (B1)"
+  ],
+  "requirements": [
+   {
+    "text": "Experience working in a laboratory",
+    "proof": [
+     0,
+     1
+    ]
+   },
+   {
+    "text": "Experience with quality control or food safety",
+    "proof": [
+     1,
+     2
+    ]
+   },
+   {
+    "text": "Experience maintaining lab equipment",
+    "proof": [
+     3
+    ]
+   },
+   {
+    "text": "Good Excel skills",
+    "proof": [
+     5
+    ]
+   },
+   {
+    "text": "Experience with DNA sequencing",
+    "proof": []
+   },
+   {
+    "text": "University degree in biology",
+    "proof": []
+   },
+   {
+    "text": "Experience training new colleagues",
+    "proof": [
+     4
+    ]
+   },
+   {
+    "text": "Experience with Python or R",
+    "proof": []
+   },
+   {
+    "text": "Accurate record keeping",
+    "proof": [
+     2
+    ]
+   },
+   {
+    "text": "Fluent German",
+    "proof": []
+   }
+  ]
+ },
+ {
+  "id": "fullstack-graduate",
+  "split": "final",
+  "cv": [
+   "Software developer intern, regional newspaper, March to August 2026",
+   "Rewrote the comment section in Vue and cut its load time in half",
+   "Added a Laravel endpoint that lets readers report abusive comments",
+   "Sat with the editors every Friday to agree on what to build next",
+   "Final-year project: timetable planner in Django with a PostgreSQL database",
+   "Wrote unit tests with pytest, 82 percent coverage",
+   "Runs the project on a small Hetzner server behind nginx",
+   "BSc Informatics, University of Zagreb, 2026",
+   "Croatian (native), English (C1), German (B1)"
+  ],
+  "requirements": [
+   {
+    "text": "Solid experience with a modern JavaScript framework",
+    "proof": [
+     1
+    ]
+   },
+   {
+    "text": "You have worked with PHP in a professional setting",
+    "proof": [
+     2
+    ]
+   },
+   {
+    "text": "Experience with React and Redux",
+    "proof": []
+   },
+   {
+    "text": "Knowledge of Python web frameworks",
+    "proof": [
+     4
+    ]
+   },
+   {
+    "text": "You write tests for your own code",
+    "proof": [
+     5
+    ]
+   },
+   {
+    "text": "Experience hosting and running web applications",
+    "proof": [
+     6
+    ]
+   },
+   {
+    "text": "Comfortable discussing priorities with stakeholders",
+    "proof": [
+     3
+    ]
+   },
+   {
+    "text": "Conversational German",
+    "proof": [
+     8
+    ]
+   },
+   {
+    "text": "Experience with Docker",
+    "proof": []
+   },
+   {
+    "text": "At least three years of professional experience",
+    "proof": []
+   }
+  ]
+ },
+ {
+  "id": "embedded-student",
+  "split": "final",
+  "cv": [
+   "Fourth-year Electrical Engineering student, Czech Technical University",
+   "Programmed an STM32 microcontroller in C to read soil moisture sensors",
+   "Designed a two-layer circuit board in KiCad and soldered ten units by hand",
+   "Found a timing fault with a logic analyser that had blocked the team for a month",
+   "Wrote the firmware update tool in Python",
+   "Leads the six-person student robotics team",
+   "Tutors maths to secondary school pupils",
+   "Czech (native), English (B2)"
+  ],
+  "requirements": [
+   {
+    "text": "Experience programming microcontrollers",
+    "proof": [
+     1
+    ]
+   },
+   {
+    "text": "PCB design experience",
+    "proof": [
+     2
+    ]
+   },
+   {
+    "text": "Hands-on hardware debugging",
+    "proof": [
+     3
+    ]
+   },
+   {
+    "text": "Leadership experience",
+    "proof": [
+     5
+    ]
+   },
+   {
+    "text": "Experience with FPGA development in VHDL or Verilog",
+    "proof": []
+   },
+   {
+    "text": "Experience with ROS",
+    "proof": []
+   },
+   {
+    "text": "Scripting in Python",
+    "proof": [
+     4
+    ]
+   },
+   {
+    "text": "Knowledge of wireless protocols such as Bluetooth Low Energy",
+    "proof": []
+   },
+   {
+    "text": "Studying electrical engineering, electronics or similar",
+    "proof": [
+     0
+    ]
+   },
+   {
+    "text": "Fluent in Czech",
+    "proof": [
+     7
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ux-designer",
+  "split": "final",
+  "cv": [
+   "Interface designer at a banking software agency, 18 months",
+   "Interviewed 24 customers about how they pay their bills",
+   "Turned the findings into wireframes and a clickable Figma prototype",
+   "Ran five usability test sessions and fixed the three most common problems",
+   "Maintains the shared component library used by four product teams",
+   "Checked colour contrast and keyboard use against WCAG 2.2",
+   "MA Interaction Design, Malmö University",
+   "Swedish (native), English (C1)"
+  ],
+  "requirements": [
+   {
+    "text": "Experience conducting user research",
+    "proof": [
+     1,
+     3
+    ]
+   },
+   {
+    "text": "Prototyping skills",
+    "proof": [
+     2
+    ]
+   },
+   {
+    "text": "Knowledge of accessibility standards",
+    "proof": [
+     5
+    ]
+   },
+   {
+    "text": "Experience with design systems",
+    "proof": [
+     4
+    ]
+   },
+   {
+    "text": "Front-end coding skills in HTML and CSS",
+    "proof": []
+   },
+   {
+    "text": "Experience with motion design in After Effects",
+    "proof": []
+   },
+   {
+    "text": "Experience in the financial sector",
+    "proof": [
+     0
+    ]
+   },
+   {
+    "text": "A portfolio of shipped mobile games",
+    "proof": []
+   },
+   {
+    "text": "Degree in design or human-computer interaction",
+    "proof": [
+     6
+    ]
+   },
+   {
+    "text": "Experience with quantitative methods like A/B testing",
+    "proof": []
+   }
+  ]
+ },
+ {
+  "id": "devops-switcher",
+  "split": "final",
+  "cv": [
+   "Network technician at an internet provider, four years",
+   "Configured switches and routers for 60 business customers",
+   "Automated router backups with Ansible",
+   "Moved the ticket system from a physical server to AWS",
+   "Set up Grafana alerts so the team hears about outages before customers do",
+   "Obtained the AWS Certified Cloud Practitioner certificate in 2026",
+   "Would like to learn Kubernetes",
+   "Hungarian (native), English (B2), Romanian (B1)"
+  ],
+  "requirements": [
+   {
+    "text": "Experience with a public cloud provider",
+    "proof": [
+     3,
+     5
+    ]
+   },
+   {
+    "text": "Experience with configuration management tools",
+    "proof": [
+     2
+    ]
+   },
+   {
+    "text": "Knowledge of monitoring and alerting",
+    "proof": [
+     4
+    ]
+   },
+   {
+    "text": "Practical Kubernetes experience",
+    "proof": []
+   },
+   {
+    "text": "Strong networking fundamentals",
+    "proof": [
+     1,
+     0
+    ]
+   },
+   {
+    "text": "Experience writing Terraform modules",
+    "proof": []
+   },
+   {
+    "text": "Cloud certification",
+    "proof": [
+     5
+    ]
+   },
+   {
+    "text": "Experience with Go or Python",
+    "proof": []
+   },
+   {
+    "text": "Willing to learn new technologies",
+    "proof": [
+     6,
+     5
+    ]
+   },
+   {
+    "text": "Fluent Romanian",
+    "proof": []
+   }
+  ]
+ },
+ {
+  "id": "office-admin",
+  "split": "final",
+  "cv": [
+   "Office assistant at a law firm, two and a half years",
+   "Booked travel and meetings for six lawyers",
+   "Prepared invoices and chased late payments",
+   "Moved 4,000 paper files into a searchable digital archive",
+   "Welcomed clients and answered the phone in French and English",
+   "Introduced a shared calendar that ended double bookings of meeting rooms",
+   "Typing speed 75 words per minute",
+   "French (native), English (C1), Dutch (A2)"
+  ],
+  "requirements": [
+   {
+    "text": "Experience managing calendars and arranging travel",
+    "proof": [
+     1,
+     5
+    ]
+   },
+   {
+    "text": "Basic bookkeeping or invoicing experience",
+    "proof": [
+     2
+    ]
+   },
+   {
+    "text": "Experience with document management",
+    "proof": [
+     3
+    ]
+   },
+   {
+    "text": "Friendly manner with visitors and callers",
+    "proof": [
+     4
+    ]
+   },
+   {
+    "text": "Good Dutch",
+    "proof": []
+   },
+   {
+    "text": "Experience with SAP",
+    "proof": []
+   },
+   {
+    "text": "Experience writing press releases",
+    "proof": []
+   },
+   {
+    "text": "Shows initiative in improving how the office works",
+    "proof": [
+     5,
+     3
+    ]
+   },
+   {
+    "text": "Experience recruiting staff",
+    "proof": []
+   },
+   {
+    "text": "Bilingual French and English",
+    "proof": [
+     4,
+     7
+    ]
+   }
+  ]
+ }
+]
